@@ -5,13 +5,13 @@
     "archive": true
   },
   "typstyle": {
-    "url": "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.1/typstyle-x86_64-unknown-linux-musl",
-    "sha256": "7aaa0b0fe54ee859c2e138c3f8d307960b06fe072ab9eb14bcf6ab50b5fe9c86",
+    "url": "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.3/typstyle-x86_64-unknown-linux-musl",
+    "sha256": "dee2de93d6218de1fb9f071edebab2e1fb7c33bf92dfde5008f56ee3126f5143",
     "archive": false
   },
   "tinymist": {
-    "url": "https://github.com/Myriad-Dreamin/tinymist/releases/download/v0.15.8/tinymist-x86_64-unknown-linux-gnu.tar.gz",
-    "sha256": "2428932e8d8b593ebc1ac4eed41fb9d3584166e1044bbcdef740b7296c348295",
+    "url": "https://github.com/Myriad-Dreamin/tinymist/releases/download/v0.15.12/tinymist-x86_64-unknown-linux-gnu.tar.gz",
+    "sha256": "95f98715f2bc3ecff528124dd691db074c15de1fe0ed2dfa8be43dda6dbbb967",
     "archive": true
   }
 }
